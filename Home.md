@@ -1,0 +1,2 @@
+Welcome to the Kamarano wiki!
+It Is Created By A 17years Old Boys In Sierra Leone, Of Course Which He Is A Sierra Leonean By The Name Mohamed A B Kamara(kamarano), Add Me On Facebook By Typing This Name
